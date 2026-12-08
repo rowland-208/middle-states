@@ -62,7 +62,7 @@
       transform.setAttribute('transform', `matrix(${horizontalScale} ${shear} 0 1 ${project(x) - x * horizontalScale} ${lift - shear * x})`);
       shade.setAttribute('opacity', middle ? progress * (index % 2 ? 0.55 : 0.3) : 0);
     });
-    for (const [selector, x, y] of [['.destination', 59, 213], ['#chicago-pin', 473, 147], ['#nc-pin', 590, 262]]) {
+    for (const [selector, x, y] of [['.destination', 59, 213], ['#charlotte-pin', 555, 247], ['#nc-pin', 590, 262]]) {
       svg.querySelector(selector).setAttribute('transform', `translate(${project(x)} ${y})`);
     }
     const [x, y] = state.position;

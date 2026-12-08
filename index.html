@@ -24,16 +24,16 @@
     <section class="postcard" aria-label="Our travel map">
       <div class="map-wrap">
         <svg class="map" viewBox="0 0 760 420" role="group" aria-labelledby="map-title map-description">
-          <title id="map-title">From Wilmington to Palo Alto, via Chicago</title>
-          <desc id="map-description">A route connects Wilmington, North Carolina to Chicago, Illinois, then Palo Alto, California. A blue plastic bag waits in Palo Alto. The middle of the map is labeled middle states, with a cactus and tumbleweed.</desc>
+          <title id="map-title">From Wilmington to Palo Alto, via Charlotte</title>
+          <desc id="map-description">A route connects Wilmington, North Carolina to Charlotte, North Carolina, then Palo Alto, California. A blue plastic bag waits in Palo Alto. The middle of the map is labeled middle states, with a cactus and tumbleweed.</desc>
           <defs>
             <filter id="shadow" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#826a5e" flood-opacity=".15"/></filter>
             <linearGradient id="bag-blue" x1="0" x2="1" y2="1"><stop stop-color="#60c1e8"/><stop offset="1" stop-color="#208bbc"/></linearGradient>
           </defs>
           <g id="map-paper">
           <image href="assets/us-map.svg" width="760" height="420"/>
-          <path id="route-nc" class="route" d="M 590 262 Q 580 165 473 147"/>
-          <path id="route-ca" class="route" d="M 473 147 Q 260 80 59 213"/>
+          <path id="route-nc" class="route" d="M 590 262 Q 580 234 555 247"/>
+          <path id="route-ca" class="route" d="M 555 247 Q 300 90 59 213"/>
           <g class="middel-states" transform="translate(0 -12)" aria-label="middle states, with a cactus and tumbleweed">
             <text x="303" y="222" text-anchor="middle" class="middel-label">middle states</text>
             <g transform="translate(253 246)" aria-hidden="true">
@@ -63,7 +63,7 @@
             <text x="-33" y="-93" class="tiny-heart">♡</text><text x="39" y="-67" class="tiny-heart">♥</text>
             <text y="30" class="map-label" text-anchor="middle" id="ca-label">Palo Alto</text>
           </g>
-          <g id="chicago-pin" transform="translate(473 147)"><circle class="pin-halo" r="13"/><circle class="pin" r="5"/><text x="5" y="30" class="map-label" text-anchor="middle">Chicago</text></g>
+          <g id="charlotte-pin" transform="translate(555 247)"><circle class="pin-halo" r="13"/><circle class="pin" r="5"/><text x="-14" y="5" class="map-label" text-anchor="end">Charlotte</text></g>
           <g id="nc-pin" transform="translate(590 262)"><circle class="pin-halo" r="13"/><circle class="pin" r="5"/><text x="-5" y="31" class="map-label" text-anchor="middle" id="nc-label">Wilmington</text></g>
           <g id="traveler" transform="translate(590 262)" filter="url(#shadow)"><g class="traveler-bob bounce-target" role="button" tabindex="0" aria-label="Bounce the smiley"><g class="traveler-plane" aria-hidden="true"><path d="M-43 0 Q-47 -4 -39 -7 L-14 -10 L2 -32 L13 -32 L5 -10 L29 -9 L36 -19 L43 -19 L40 -3 Q40 3 30 4 L4 4 L13 23 L3 23 L-15 5 L-37 5 Z" fill="#fffdf9" stroke="#bb7c83" stroke-width="2"/><path d="M-36 -3 H-21" stroke="#88b6ca" stroke-width="3" stroke-linecap="round"/></g><rect class="traveler-card" x="-29" y="-70" width="58" height="49" rx="17" fill="#fffdf9" stroke="#e9dcd2"/><path class="traveler-card" d="M-6 -21 L0 -14 L6 -21" fill="#fffdf9"/><text y="-36" text-anchor="middle" font-size="27" id="traveler-emoji">🥹</text><text x="0" y="-77" text-anchor="middle" class="me-label">ME</text></g></g>
         </svg>
@@ -72,10 +72,10 @@
     </section>
     <section class="itinerary" aria-label="Trip itinerary">
       <article id="stop-nc" class="stop"><span class="stop-number">01</span><div><p class="stop-date">THE STARTING POINT</p><h3>Wilmington</h3></div><span class="stop-state">HERE NOW</span></article>
-      <article id="stop-chicago" class="stop"><span class="stop-number">02</span><div><p class="stop-date">MON, SEP 21 · 3 PM ET</p><h3>Chicago</h3></div><span class="stop-state">UP NEXT</span></article>
-      <article id="stop-ca" class="stop"><span class="stop-number">03</span><div><p class="stop-date">FRI, SEP 25 · 6 PM PT</p><h3>You!! <span>♡</span></h3></div><span class="stop-state">THE DESTINATION</span></article>
+      <article id="stop-charlotte" class="stop"><span class="stop-number">02</span><div><p class="stop-date">FRI, DEC 11 · 10:21 AM ET</p><h3>Charlotte</h3></div><span class="stop-state">UP NEXT</span></article>
+      <article id="stop-ca" class="stop"><span class="stop-number">03</span><div><p class="stop-date">FRI, DEC 11 · 4:30 PM PT</p><h3>You!! <span>♡</span></h3></div><span class="stop-state">THE DESTINATION</span></article>
     </section>
-    <section class="preview" aria-label="Trip preview"><div class="preview-options" role="group" aria-label="Preview a trip stop"><button data-preview="live" aria-pressed="true">Live</button><button data-preview="nc" aria-pressed="false">In Wilmington</button><button data-preview="flightChicago" aria-pressed="false">✈ Chicago</button><button data-preview="chicago" aria-pressed="false">In Chicago</button><button data-preview="flightCalifornia" aria-pressed="false">✈ California</button><button data-preview="ca" aria-pressed="false">Together ♡</button></div></section>
+    <section class="preview" aria-label="Trip preview"><div class="preview-options" role="group" aria-label="Preview a trip stop"><button data-preview="live" aria-pressed="true">Live</button><button data-preview="nc" aria-pressed="false">In Wilmington</button><button data-preview="flightCharlotte" aria-pressed="false">✈ Charlotte</button><button data-preview="charlotte" aria-pressed="false">In Charlotte</button><button data-preview="flightCalifornia" aria-pressed="false">✈ California</button><button data-preview="ca" aria-pressed="false">Together ♡</button></div></section>
   </main>
 </body>
 </html>

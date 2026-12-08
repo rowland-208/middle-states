@@ -1,14 +1,14 @@
 /* Explicit offsets keep the schedule identical in every visitor's timezone.
-   September: Eastern UTC−04, Chicago UTC−05, Pacific UTC−07.
+   December: Eastern UTC−05 (Wilmington and Charlotte), Pacific UTC−08.
    Flight positions follow elapsed time, not live GPS. */
 (function (root) {
   const trip = {
-    chicagoDeparture: Date.parse('2026-09-21T13:00:00-04:00'),
-    chicagoArrival: Date.parse('2026-09-21T15:00:00-04:00'),
-    californiaDeparture: Date.parse('2026-09-25T13:30:00-05:00'),
-    californiaArrival: Date.parse('2026-09-25T16:20:00-07:00'),
-    reunion: Date.parse('2026-09-25T18:00:00-07:00'),
-    points: { nc: [590, 262], chicago: [473, 147], ca: [59, 213] },
+    charlotteDeparture: Date.parse('2026-12-11T08:55:00-05:00'),
+    charlotteArrival: Date.parse('2026-12-11T10:21:00-05:00'),
+    californiaDeparture: Date.parse('2026-12-11T12:00:00-05:00'),
+    californiaArrival: Date.parse('2026-12-11T14:54:00-08:00'),
+    reunion: Date.parse('2026-12-11T16:30:00-08:00'),
+    points: { nc: [590, 262], charlotte: [555, 247], ca: [59, 213] },
     // Sample the same quadratic curves used by the SVG, then interpolate by
     // distance so half the flight time means half the illustrated route length.
     routePoint(from, control, to, progress) {
@@ -27,13 +27,13 @@
     },
     getState(now) {
       const remaining = Math.max(0, Math.ceil((this.reunion - now) / 1000));
-      const stop = now >= this.californiaArrival ? 'ca' : now >= this.chicagoArrival ? 'chicago' : 'nc';
+      const stop = now >= this.californiaArrival ? 'ca' : now >= this.charlotteArrival ? 'charlotte' : 'nc';
       let flight = null;
-      if (now >= this.chicagoDeparture && now < this.chicagoArrival) flight = { to: 'chicago', progress: (now-this.chicagoDeparture)/(this.chicagoArrival-this.chicagoDeparture) };
+      if (now >= this.charlotteDeparture && now < this.charlotteArrival) flight = { to: 'charlotte', progress: (now-this.charlotteDeparture)/(this.charlotteArrival-this.charlotteDeparture) };
       if (now >= this.californiaDeparture && now < this.californiaArrival) flight = { to: 'ca', progress: (now-this.californiaDeparture)/(this.californiaArrival-this.californiaDeparture) };
-      const position = flight ? (flight.to === 'chicago'
-        ? this.routePoint(this.points.nc, [580,165], this.points.chicago, flight.progress)
-        : this.routePoint(this.points.chicago, [260,80], this.points.ca, flight.progress)) : this.points[stop];
+      const position = flight ? (flight.to === 'charlotte'
+        ? this.routePoint(this.points.nc, [580,234], this.points.charlotte, flight.progress)
+        : this.routePoint(this.points.charlotte, [300,90], this.points.ca, flight.progress)) : this.points[stop];
       return { stop, flight, position, reunited: now >= this.reunion,
         hours: Math.floor(remaining / 3600), minutes: Math.floor(remaining % 3600 / 60), seconds: remaining % 60 };
     },

@@ -2,11 +2,11 @@
 
 A small, responsive countdown postcard. Plain HTML, CSS, and JavaScript; no build step or API keys.
 
-The countdown shows **total hours**, minutes, and seconds until September 25, 2026 at 6 PM Pacific (September 26 at 01:00 UTC).
+The countdown shows **total hours**, minutes, and seconds until Friday, December 11, 2026 at 4:30 PM Pacific (December 12 at 00:30 UTC).
 
-- Monday, September 21: fly Wilmington → Chicago from 1–3 PM Eastern.
-- Friday, September 25: fly Chicago → California from 1:30 PM Central to 4:20 PM Pacific.
-- Friday, September 25: reunion at 6 PM Pacific, after landing.
+- Friday, December 11: fly Wilmington → Charlotte (AA 5836) from 8:55 to 10:21 AM Eastern.
+- Friday, December 11: fly Charlotte → San Francisco (AA 2569) from 12:00 PM Eastern to 2:54 PM Pacific.
+- Friday, December 11: reunion at 4:30 PM Pacific, after landing.
 
 The smiley rides a plane along each illustrated route in proportion to elapsed flight time. These are scheduled positions, not GPS tracking. City markers use approximate geographic coordinates.
 

@@ -1,8 +1,8 @@
 const trip = globalThis.Trip;
 let preview = 'live';
 let lastPhase;
-const previews = { nc: trip.chicagoArrival - 86400000, chicago: trip.chicagoArrival, ca: trip.reunion, flightChicago: (trip.chicagoDeparture + trip.chicagoArrival) / 2, flightCalifornia: (trip.californiaDeparture + trip.californiaArrival) / 2 };
-const statuses = { nc: 'Currently in Wilmington · thinking of you', chicago: 'Currently in Chicago · one stop closer', ca: 'Finally together · delivery complete ♡' };
+const previews = { nc: trip.charlotteArrival - 86400000, charlotte: trip.charlotteArrival, ca: trip.reunion, flightCharlotte: (trip.charlotteDeparture + trip.charlotteArrival) / 2, flightCalifornia: (trip.californiaDeparture + trip.californiaArrival) / 2 };
+const statuses = { nc: 'Currently in Wilmington · thinking of you', charlotte: 'Currently in Charlotte · one stop closer', ca: 'Finally together · delivery complete ♡' };
 
 function render() {
   const state = trip.getState(preview === 'live' ? Date.now() : previews[preview]);
@@ -18,8 +18,8 @@ function render() {
   const phase = state.flight ? `flight-${state.flight.to}` : state.reunited ? 'together' : state.stop;
   if (phase !== lastPhase) {
     document.getElementById('traveler-emoji').textContent = state.reunited ? '🥰' : '🥹';
-    document.getElementById('location-status').innerHTML = `<span class="status-dot"></span>${state.flight ? (state.flight.to === 'chicago' ? 'On the way to Chicago ✈' : 'On the way to California ✈') : state.stop === 'ca' && !state.reunited ? 'Landed in California · on my way to you' : statuses[state.stop]}`;
-    const stops = ['nc', 'chicago', 'ca'];
+    document.getElementById('location-status').innerHTML = `<span class="status-dot"></span>${state.flight ? (state.flight.to === 'charlotte' ? 'On the way to Charlotte ✈' : 'On the way to California ✈') : state.stop === 'ca' && !state.reunited ? 'Landed in California · on my way to you' : statuses[state.stop]}`;
+    const stops = ['nc', 'charlotte', 'ca'];
     for (const [index, stop] of stops.entries()) {
       const element = document.getElementById(`stop-${stop}`);
       element.classList.toggle('active', !state.flight && state.stop === stop);
