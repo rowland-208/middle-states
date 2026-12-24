@@ -2,11 +2,13 @@
 
 A small, responsive countdown postcard. Plain HTML, CSS, and JavaScript; no build step or API keys.
 
-The countdown shows **total hours**, minutes, and seconds until Friday, December 11, 2026 at 4:30 PM Pacific (December 12 at 00:30 UTC).
+The countdown shows **total hours**, minutes, and seconds until Friday, January 22, 2027 at 6:30 PM Pacific (January 23 at 02:30 UTC).
 
-- Friday, December 11: fly Wilmington → Charlotte (AA 5836) from 8:55 to 10:21 AM Eastern.
-- Friday, December 11: fly Charlotte → San Francisco (AA 2569) from 12:00 PM Eastern to 2:54 PM Pacific.
-- Friday, December 11: reunion at 4:30 PM Pacific, after landing.
+- Friday, January 22: fly Wilmington → Charlotte (AA 6095) from 12:05 PM to about 1:20 PM Eastern.
+- Friday, January 22: fly Charlotte → San Francisco (AA 3287) from about 2:00 PM Eastern to 4:56 PM Pacific.
+- Friday, January 22: reunion at 6:30 PM Pacific, after landing.
+
+The Charlotte layover times are estimates; replace them with the exact times from the booking when known.
 
 The smiley rides a plane along each illustrated route in proportion to elapsed flight time. These are scheduled positions, not GPS tracking. City markers use approximate geographic coordinates.
 

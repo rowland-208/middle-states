@@ -1,13 +1,13 @@
 /* Explicit offsets keep the schedule identical in every visitor's timezone.
-   December: Eastern UTC−05 (Wilmington and Charlotte), Pacific UTC−08.
+   January: Eastern UTC−05 (Wilmington and Charlotte), Pacific UTC−08.
    Flight positions follow elapsed time, not live GPS. */
 (function (root) {
   const trip = {
-    charlotteDeparture: Date.parse('2026-12-11T08:55:00-05:00'),
-    charlotteArrival: Date.parse('2026-12-11T10:21:00-05:00'),
-    californiaDeparture: Date.parse('2026-12-11T12:00:00-05:00'),
-    californiaArrival: Date.parse('2026-12-11T14:54:00-08:00'),
-    reunion: Date.parse('2026-12-11T16:30:00-08:00'),
+    charlotteDeparture: Date.parse('2027-01-22T12:05:00-05:00'),
+    charlotteArrival: Date.parse('2027-01-22T13:20:00-05:00'),
+    californiaDeparture: Date.parse('2027-01-22T14:00:00-05:00'),
+    californiaArrival: Date.parse('2027-01-22T16:56:00-08:00'),
+    reunion: Date.parse('2027-01-22T18:30:00-08:00'),
     points: { nc: [590, 262], charlotte: [555, 247], ca: [59, 213] },
     // Sample the same quadratic curves used by the SVG, then interpolate by
     // distance so half the flight time means half the illustrated route length.

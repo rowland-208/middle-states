@@ -3,11 +3,11 @@ const assert = require('node:assert/strict');
 const trip = require('./trip.js');
 
 test('flight windows use Eastern and Pacific offsets', () => {
-  assert.equal(new Date(trip.charlotteDeparture).toISOString(), '2026-12-11T13:55:00.000Z');
-  assert.equal(new Date(trip.charlotteArrival).toISOString(), '2026-12-11T15:21:00.000Z');
-  assert.equal(new Date(trip.californiaDeparture).toISOString(), '2026-12-11T17:00:00.000Z');
-  assert.equal(new Date(trip.californiaArrival).toISOString(), '2026-12-11T22:54:00.000Z');
-  assert.equal(new Date(trip.reunion).toISOString(), '2026-12-12T00:30:00.000Z');
+  assert.equal(new Date(trip.charlotteDeparture).toISOString(), '2027-01-22T17:05:00.000Z');
+  assert.equal(new Date(trip.charlotteArrival).toISOString(), '2027-01-22T18:20:00.000Z');
+  assert.equal(new Date(trip.californiaDeparture).toISOString(), '2027-01-22T19:00:00.000Z');
+  assert.equal(new Date(trip.californiaArrival).toISOString(), '2027-01-23T00:56:00.000Z');
+  assert.equal(new Date(trip.reunion).toISOString(), '2027-01-23T02:30:00.000Z');
 });
 for (const [start, end, from, to] of [
   ['charlotteDeparture', 'charlotteArrival', 'nc', 'charlotte'],
@@ -30,7 +30,7 @@ test('landing in California does not end the reunion countdown', () => {
   const landed = trip.getState(trip.californiaArrival);
   assert.equal(landed.reunited, false);
   assert.equal(landed.hours, 1);
-  assert.equal(landed.minutes, 36);
+  assert.equal(landed.minutes, 34);
   assert.equal(trip.getState(trip.reunion-1).seconds, 1);
   assert.equal(trip.getState(trip.reunion).reunited, true);
   assert.equal(trip.getState(trip.reunion+86400000).hours, 0);
